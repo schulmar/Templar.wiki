@@ -10,7 +10,7 @@ In the graph view the whole instantiation graph can be seen:
 
 ![An example graph midway through instaniation](http://i.imgur.com/ImtOWkW.png)
 
-In this graph the nodes signify template instantiations (angle boxes) or memoizations (ellipses). Edges show the dependency of one template on another. The color of a node indicates the current status of the template instantiation/memoization: Grey means the node has not yet been reached. Orange means the node is being instaniated (right now). Green means the node has been instantiated.
+In this graph the nodes signify template instantiations (angle boxes) or memoizations (ellipses). Edges show the dependency of one template on another. The color of a node indicates the current status of the template instantiation/memoization: Grey means the node has not yet been reached. Orange means the node is being instaniated (right now). Green means the node has been instantiated. The blue border on a node means that it was selected (by clicking on it).
 
 While stepping through the instantiation the code browser will show the relevant section of the source code. Below the source code browser the type of the current event (Begin/End? of instantiation), the kind (Instantiation, Memoization), the name and the file position of the relevant code are displayed. Besides this a list of all instantiations that have begun but not yet ended is shown (you can select them to jump to them in the graph/source code browser)
 
