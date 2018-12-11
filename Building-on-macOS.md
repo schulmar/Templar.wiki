@@ -13,14 +13,16 @@ git checkout feature/templight2
 git submodule update --init --recursive
 ```
 
-Make a build directory and compile inside it
+Make a build directory and compile inside it:
 
 ```
 mkdir build && cd build
-cmake "-DCMAKE_CXX_FLAGS=-isystem $(brew --prefix graphviz)/include" ..
+cmake -DCMAKE_CXX_FLAGS="-isystem $(brew --prefix graphviz)/include -isystem $(brew --prefix boost)/include -Wl,-L$(brew --prefix yaml-cpp)/lib" -DBOOST_ROOT="$(brew --prefix boost)" ..
 make
 ```
 
-Almost!
+Run:
 
-This header is missing: `boost/iterator/iterator_facade.hpp`
+```
+./Templar
+```
